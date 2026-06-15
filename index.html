@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solida Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Thoeung Solida</div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="fas fa-bars menu-icon" id="menu-icon"></i>
+
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm Solida</h1>
+                <p>Web Developer & Software Engineering student at BELTEI International University. Building clean, fast, and beautiful websites.</p>
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+            <img src="solida.jpg" alt="Solida's Portrait" class="hero-image">
+        </section>
+
+        <section id="about" class="about">
+            <center><h2>About Me</h2></center>
+            <h3>Thoeung Solida</h3>
+            <h4>Date of Birth: 01-01-2008</h4>
+            <h4>Nationality: Khmer</h4>
+            <p>I'm a passionate web developer with a strong foundation in HTML, CSS, and JavaScript. I enjoy creating responsive and user-friendly websites that provide a great user experience. I'm currently pursuing my studies in software engineering at BELTEI International University, where I'm honing my skills and expanding my knowledge in the field of web development.</p>
+        </section>
+
+        <section id="projects" class="projects">
+            <center>
+                <h2>Projects</h2>
+                <p>Here are some of my recent projects:</p>
+            </center>
+
+            <div class="row">
+                <div class="col-3 card">
+                    <img src="./Img/burger1.png" alt="Project 1">
+                    <h3>Project 1</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+
+                <div class="col-3 card">
+                    <img src="./Img/burger2.png" alt="Project 2">
+                    <h3>Project 2</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+
+                <div class="col-3 card">
+                    <img src="./Img/burger3.png" alt="Project 3">
+                    <h3>Project 3</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="col-3 card">
+                    <img src="./Img/burger4.png" alt="Project 4">
+                    <h3>Project 4</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="col-3 card">
+                    <img src="./Img/burger5.png" alt="Project 5">
+                    <h3>Project 5</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="col-3 card">
+                    <img src="./Img/burger6.png" alt="Project 6">
+                    <h3>Project 6</h3>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skill">
+            <h2>Skills</h2>
+            <p>Here are some of my core technical skills:</p>
+            <ul>
+                <li><i class="fab fa-html5"></i> HTML </li>
+                <li><i class="fab fa-css3-alt"></i> CSS </li>
+                <li><i class="fab fa-js"></i> JavaScript </li>
+                <li><i class="fab fa-bootstrap"></i> Bootstrap </li>
+                <li><i class="fab fa-github"></i> GitHub </li>
+            </ul>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out if you have any questions or opportunities!</p>
+            <button class="btn"><a href="tel:+855077346120"><i class="fas fa-phone"></i> Call</a></button>
+            <button class="btn"><a href="mailto:thoeungsolida@gmail.com"><i class="fas fa-envelope"></i> Send Email</a></button>
+        </section>
+    </main>
+
+    <script>
+        const menuIcon = document.getElementById('menu-icon');
+        const navLinks = document.getElementById('nav-links');
+
+        menuIcon.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
